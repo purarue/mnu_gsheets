@@ -17,7 +17,7 @@ google-auth==2.40.3; python_version >= '3.7'
 google-auth-httplib2==0.2.0
 google-auth-oauthlib==1.2.2; python_version >= '3.6'
 googleapis-common-protos==1.70.0; python_version >= '3.7'
-httplib2==0.30.0; python_version >= '3.6'
+httplib2==0.32.0; python_version >= '3.6'
 idna==3.15; python_version >= '3.6'
 jikanpy==4.3.2; python_version >= '3.6'
 logzero==1.7.0
